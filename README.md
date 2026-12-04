@@ -1,10 +1,10 @@
 # x402-activity
 
-What x402 payments on Base are actually paying for, rebuilt from raw chain data.
+What x402 payments on Base pay for, rebuilt from raw chain data.
 
-Live: https://x402-activity.vercel.app
+Live: https://x402-activity.paultimofeev.com
 
-Chainalysis counts 138.5M cumulative x402 transactions on Base, up 65% from 2025-Q4 to 2026-Q3. This project asks the obvious next question: who is getting paid, for what, and by whom. No third-party analytics tables; everything comes from Base RPC calls, Coinbase's public x402 discovery registry, and the open-source x402scan facilitator list.
+Chainalysis counts 138.5M cumulative x402 transactions on Base, up 65% from 2025-Q4 to 2026-Q3. This project measures who gets paid, for what, and by whom. No third-party analytics tables; everything comes from Base RPC calls, Coinbase's public x402 discovery registry, and the open-source x402scan facilitator list.
 
 ## Findings (four sample weeks: Feb 9, May 11, Aug 10, Oct 7, 2026)
 
