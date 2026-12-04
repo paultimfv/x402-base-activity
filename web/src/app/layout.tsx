@@ -7,7 +7,7 @@ const sans = IBM_Plex_Sans({ variable: "--font-sans", subsets: ["latin"], weight
 const mono = IBM_Plex_Mono({ variable: "--font-mono", subsets: ["latin"], weight: ["400", "500"] });
 
 export const metadata: Metadata = {
-  title: "What's Happening on X402?",
+  title: "x402 payments on Base",
   description:
     "x402 USDC payments on Base from four sample weeks of onchain data: payees, payers, payment sizes and facilitators.",
 };
