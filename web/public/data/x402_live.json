@@ -1,22 +1,12 @@
 {
- "updatedAt": "2026-12-06T21:46+00:00",
- "throughBlock": 67015224,
- "throughTime": "2026-12-06T21:43+00:00",
+ "updatedAt": "2026-12-07T03:15+00:00",
+ "throughBlock": 67114238,
+ "throughTime": "2026-12-07T03:13+00:00",
  "window": {
-  "from": "2026-11-29",
-  "to": "2026-12-05"
+  "from": "2026-11-30",
+  "to": "2026-12-06"
  },
  "daily": [
-  {
-   "day": "2026-11-07",
-   "payments": 303760,
-   "usd": 3369174.57,
-   "payers": 0,
-   "median_usd": 0.01,
-   "facilitator_share": 0.649,
-   "top_payee_share": 0.474,
-   "top_payee": "AX1"
-  },
   {
    "day": "2026-11-08",
    "payments": 272365,
@@ -299,12 +289,22 @@
   },
   {
    "day": "2026-12-06",
-   "payments": 259188,
-   "usd": 1000406.84,
-   "payers": 6101,
+   "payments": 278029,
+   "usd": 1049558.68,
+   "payers": 6448,
    "median_usd": 0.0185,
    "facilitator_share": 0.942,
-   "top_payee_share": 0.433,
+   "top_payee_share": 0.435,
+   "top_payee": "AX1"
+  },
+  {
+   "day": "2026-12-07",
+   "payments": 40063,
+   "usd": 83845.67,
+   "payers": 1423,
+   "median_usd": 0.0185,
+   "facilitator_share": 0.966,
+   "top_payee_share": 0.61,
    "top_payee": "AX1"
   }
  ],
@@ -313,121 +313,121 @@
    "payee": "0x7284d41b5b852f2bd4c99bdf95043d84452d299c",
    "name": "AX1",
    "category": "AI inference",
-   "payments": 968244,
-   "usd": 17797.92,
-   "share": 0.4785
+   "payments": 950292,
+   "usd": 17428.16,
+   "share": 0.4698
   },
   {
    "payee": "0x589a2314a2e05f45e40c4823da3ba58d421db3d8",
    "name": null,
    "category": null,
-   "payments": 248229,
-   "usd": 3539.99,
-   "share": 0.1227
+   "payments": 250261,
+   "usd": 3550.15,
+   "share": 0.1237
   },
   {
    "payee": "0x9c955c40dc98fce89a133f402ffbf94070e6e299",
    "name": null,
    "category": null,
-   "payments": 194224,
-   "usd": 194.22,
-   "share": 0.096
+   "payments": 166973,
+   "usd": 166.97,
+   "share": 0.0825
   },
   {
    "payee": "0x8b29dabd6fbb5a09dacbc7978eaed66a8540721d",
    "name": "Clash of Coins probe",
    "category": "Infra & testing",
-   "payments": 54460,
-   "usd": 1076.03,
-   "share": 0.0269
+   "payments": 58892,
+   "usd": 1164.54,
+   "share": 0.0291
   },
   {
    "payee": "0x44adc7d3199486730d6346f2dc2424de97124700",
    "name": "Storm Station 247",
    "category": "Data & search APIs",
-   "payments": 48736,
-   "usd": 57.91,
-   "share": 0.0241
+   "payments": 39739,
+   "usd": 47.21,
+   "share": 0.0196
   },
   {
    "payee": "0xa9dd7cc9cbf0e05551332209289f04be36bc2315",
    "name": "claw402 \u2014 x402 API Payment Gateway",
    "category": "x402scan origin",
-   "payments": 36551,
-   "usd": 73.1,
-   "share": 0.0181
+   "payments": 35855,
+   "usd": 71.71,
+   "share": 0.0177
   },
   {
    "payee": "0x88a4cdea106f18e919613a4eaed8efdb2183e9ea",
    "name": null,
    "category": null,
-   "payments": 25260,
-   "usd": 252.6,
+   "payments": 25259,
+   "usd": 252.59,
    "share": 0.0125
-  },
-  {
-   "payee": "0x8612dfdc421f80336cd14e8ef9cb1e765db5ab88",
-   "name": null,
-   "category": null,
-   "payments": 20658,
-   "usd": 2965777.34,
-   "share": 0.0102
   },
   {
    "payee": "0x9fb365e4e9385e2a39febad70368267e6f571d9a",
    "name": "OneShot Agent",
    "category": "Data & search APIs",
-   "payments": 20313,
-   "usd": 646.38,
-   "share": 0.01
-  },
-  {
-   "payee": "0xe9030014f5dae217d0a152f02a043567b16c1abf",
-   "name": "BlockRun",
-   "category": "AI inference",
-   "payments": 17310,
-   "usd": 697.42,
-   "share": 0.0086
+   "payments": 24543,
+   "usd": 772.32,
+   "share": 0.0121
   },
   {
    "payee": "0x29a57013bbf3fdbe2ccd6d3612fd45fd7ef27984",
    "name": null,
    "category": null,
-   "payments": 16816,
-   "usd": 16.82,
-   "share": 0.0083
+   "payments": 19364,
+   "usd": 19.36,
+   "share": 0.0096
+  },
+  {
+   "payee": "0x8612dfdc421f80336cd14e8ef9cb1e765db5ab88",
+   "name": null,
+   "category": null,
+   "payments": 19362,
+   "usd": 2753687.67,
+   "share": 0.0096
+  },
+  {
+   "payee": "0xe9030014f5dae217d0a152f02a043567b16c1abf",
+   "name": "BlockRun",
+   "category": "AI inference",
+   "payments": 19256,
+   "usd": 677.07,
+   "share": 0.0095
   },
   {
    "payee": "0xf732ea490c5766071785a2310523f7fa2cebb829",
    "name": "Pocket Network",
    "category": "API gateways",
-   "payments": 16247,
-   "usd": 81.24,
-   "share": 0.008
+   "payments": 15804,
+   "usd": 79.02,
+   "share": 0.0078
   },
   {
    "payee": "0x793e7190653ff67917047c1945de03b3f491a43d",
    "name": null,
    "category": null,
-   "payments": 15852,
-   "usd": 158.55,
-   "share": 0.0078
+   "payments": 15537,
+   "usd": 155.4,
+   "share": 0.0077
   },
   {
    "payee": "0x524c827cd1d5691817706763fb67574d107578b1",
    "name": null,
    "category": null,
-   "payments": 13687,
-   "usd": 492732.0,
-   "share": 0.0068
+   "payments": 12845,
+   "usd": 462420.0,
+   "share": 0.0064
   },
   {
    "payee": "0xaf36084a4dc0ce760a6dcfa46cf129e140c92aa9",
    "name": null,
    "category": null,
-   "payments": 13687,
-   "usd": 54748.0,
-   "share": 0.0068
+   "payments": 12845,
+   "usd": 51380.0,
+   "share": 0.0064
   }
  ]
 }
