@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-20T19:55+00:00",
- "throughBlock": 73030636,
- "throughTime": "2026-12-20T19:55+00:00",
+ "updatedAt": "2026-12-20T23:18+00:00",
+ "throughBlock": 73091462,
+ "throughTime": "2026-12-20T23:17+00:00",
  "window": {
   "from": "2026-12-13",
   "to": "2026-12-19"
@@ -299,12 +299,12 @@
   },
   {
    "day": "2026-12-20",
-   "payments": 371719,
-   "usd": 813776.0,
-   "payers": 16734,
+   "payments": 414776,
+   "usd": 990046.67,
+   "payers": 17369,
    "median_usd": 0.0185,
-   "facilitator_share": 0.806,
-   "top_payee_share": 0.592,
+   "facilitator_share": 0.82,
+   "top_payee_share": 0.604,
    "top_payee": "AX1"
   }
  ],
