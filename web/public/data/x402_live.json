@@ -1,7 +1,7 @@
 {
- "updatedAt": "2027-01-02T08:58+00:00",
- "throughBlock": 78449302,
- "throughTime": "2027-01-02T08:57+00:00",
+ "updatedAt": "2027-01-02T16:06+00:00",
+ "throughBlock": 78577583,
+ "throughTime": "2027-01-02T16:04+00:00",
  "window": {
   "from": "2026-12-26",
   "to": "2027-01-01"
@@ -299,12 +299,12 @@
   },
   {
    "day": "2027-01-02",
-   "payments": 68295,
-   "usd": 391600.0,
-   "payers": 4193,
+   "payments": 102891,
+   "usd": 676004.62,
+   "payers": 5946,
    "median_usd": 0.001,
-   "facilitator_share": 0.893,
-   "top_payee_share": 0.292,
+   "facilitator_share": 0.879,
+   "top_payee_share": 0.194,
    "top_payee": "0x589a2314a2e05f45e40c4823da3ba58d421db3d8"
   }
  ],
